@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:msu-football-20260904@wswaldmann-lgtm.github.io
-DTSTAMP:20261001T044359Z
+DTSTAMP:20261127T140032Z
 DTSTART:20260904T230000Z
 DTEND:20260905T010000Z
 SUMMARY:🏈 MSU vs Toledo
@@ -20,7 +20,7 @@ URL:https://wswaldmann-lgtm.github.io/msu-Football---basketball-/
 END:VEVENT
 BEGIN:VEVENT
 UID:msu-football-20260912@wswaldmann-lgtm.github.io
-DTSTAMP:20261001T044359Z
+DTSTAMP:20261127T140032Z
 DTSTART:20260912T193000Z
 DTEND:20260912T213000Z
 SUMMARY:🏈 MSU vs Eastern Michigan
@@ -31,7 +31,7 @@ URL:https://wswaldmann-lgtm.github.io/msu-Football---basketball-/
 END:VEVENT
 BEGIN:VEVENT
 UID:msu-football-20260919@wswaldmann-lgtm.github.io
-DTSTAMP:20261001T044359Z
+DTSTAMP:20261127T140032Z
 DTSTART:20260919T233000Z
 DTEND:20260920T013000Z
 SUMMARY:🏈 MSU at Notre Dame
@@ -42,7 +42,7 @@ URL:https://wswaldmann-lgtm.github.io/msu-Football---basketball-/
 END:VEVENT
 BEGIN:VEVENT
 UID:msu-football-20260926@wswaldmann-lgtm.github.io
-DTSTAMP:20261001T044359Z
+DTSTAMP:20261127T140032Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:🏈 MSU vs Nebraska (time TBA)
@@ -54,7 +54,7 @@ URL:https://wswaldmann-lgtm.github.io/msu-Football---basketball-/
 END:VEVENT
 BEGIN:VEVENT
 UID:msu-football-20261003@wswaldmann-lgtm.github.io
-DTSTAMP:20261001T044359Z
+DTSTAMP:20261127T140032Z
 DTSTART:20261003T163000Z
 DTEND:20261003T183000Z
 SUMMARY:🏈 MSU at Wisconsin
@@ -65,7 +65,7 @@ URL:https://wswaldmann-lgtm.github.io/msu-Football---basketball-/
 END:VEVENT
 BEGIN:VEVENT
 UID:msu-football-20261010@wswaldmann-lgtm.github.io
-DTSTAMP:20261001T044359Z
+DTSTAMP:20261127T140032Z
 DTSTART:20261010T193000Z
 DTEND:20261010T213000Z
 SUMMARY:🏈 MSU vs Illinois
@@ -76,31 +76,29 @@ URL:https://wswaldmann-lgtm.github.io/msu-Football---basketball-/
 END:VEVENT
 BEGIN:VEVENT
 UID:msu-football-20261017@wswaldmann-lgtm.github.io
-DTSTAMP:20261001T044359Z
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20261018
-SUMMARY:🏈 MSU vs Northwestern (time TBA)
-TRANSP:TRANSPARENT
+DTSTAMP:20261127T140032Z
+DTSTART:20261017T160000Z
+DTEND:20261017T180000Z
+SUMMARY:🏈 MSU vs Northwestern
 LOCATION:Fitzgerald's old team
-DESCRIPTION:Time TBD · Fitzgerald's old team\nhttps://wswaldmann-lgtm.gith
+DESCRIPTION:12:00 PM · Fitzgerald's old team\nhttps://wswaldmann-lgtm.gith
  ub.io/msu-Football---basketball-/
 URL:https://wswaldmann-lgtm.github.io/msu-Football---basketball-/
 END:VEVENT
 BEGIN:VEVENT
 UID:msu-football-20261024@wswaldmann-lgtm.github.io
-DTSTAMP:20261001T044359Z
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261025
-SUMMARY:🏈 MSU at UCLA (time TBA)
-TRANSP:TRANSPARENT
+DTSTAMP:20261127T140032Z
+DTSTART:20261024T193000Z
+DTEND:20261024T213000Z
+SUMMARY:🏈 MSU at UCLA
 LOCATION:Rose Bowl\, Pasadena
-DESCRIPTION:Time TBD · Rose Bowl\, Pasadena\nhttps://wswaldmann-lgtm.githu
- b.io/msu-Football---basketball-/
+DESCRIPTION:3:30 PM · Rose Bowl\, Pasadena\nhttps://wswaldmann-lgtm.github
+ .io/msu-Football---basketball-/
 URL:https://wswaldmann-lgtm.github.io/msu-Football---basketball-/
 END:VEVENT
 BEGIN:VEVENT
 UID:msu-football-20261107@wswaldmann-lgtm.github.io
-DTSTAMP:20261001T044359Z
+DTSTAMP:20261127T140032Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:🏈 MSU at Michigan (time TBA)
@@ -112,7 +110,7 @@ URL:https://wswaldmann-lgtm.github.io/msu-Football---basketball-/
 END:VEVENT
 BEGIN:VEVENT
 UID:msu-football-20261114@wswaldmann-lgtm.github.io
-DTSTAMP:20261001T044359Z
+DTSTAMP:20261127T140032Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:🏈 MSU vs Washington (time TBA)
@@ -124,7 +122,7 @@ URL:https://wswaldmann-lgtm.github.io/msu-Football---basketball-/
 END:VEVENT
 BEGIN:VEVENT
 UID:msu-football-20261121@wswaldmann-lgtm.github.io
-DTSTAMP:20261001T044359Z
+DTSTAMP:20261127T140032Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:🏈 MSU vs Oregon (time TBA)
@@ -136,14 +134,13 @@ URL:https://wswaldmann-lgtm.github.io/msu-Football---basketball-/
 END:VEVENT
 BEGIN:VEVENT
 UID:msu-football-20261128@wswaldmann-lgtm.github.io
-DTSTAMP:20261001T044359Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:🏈 MSU at Rutgers (time TBA)
-TRANSP:TRANSPARENT
-LOCATION:Season Finale
-DESCRIPTION:Time TBD · Season Finale\nhttps://wswaldmann-lgtm.github.io/ms
- u-Football---basketball-/
+DTSTAMP:20261127T140032Z
+DTSTART:20261128T211500Z
+DTEND:20261128T231500Z
+SUMMARY:🏈 MSU at Rutgers
+LOCATION:BTN Season Finale
+DESCRIPTION:4:15 PM · BTN Season Finale\nhttps://wswaldmann-lgtm.github.io
+ /msu-Football---basketball-/
 URL:https://wswaldmann-lgtm.github.io/msu-Football---basketball-/
 END:VEVENT
 END:VCALENDAR
