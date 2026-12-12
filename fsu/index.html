@@ -2051,9 +2051,14 @@ function getGames(section) {
     .sort((a,b) => a.date - b.date);
 }
 
+function sportOver(sec) {
+  const now = Date.now();
+  return !getGames(sec).some(g => now < g.date.getTime() + 4*3600*1000);
+}
 function findNext() {
   const now = new Date();
-  const games = getGames(activeTab);
+  // If this sport's season is over, count down to the other sport's next game
+  const games = getGames(sportOver(activeTab) ? (activeTab === 'football' ? 'basketball' : 'football') : activeTab);
   for (const g of games) {
     // game "ends" ~4 hours after start
     if (now < new Date(g.date.getTime() + 4*3600*1000)) return g;
@@ -2128,6 +2133,12 @@ function jumpToNext() {
 }
 
 // ===== Init =====
+// Open on basketball once football season is over (and vice versa)
+if (sportOver(activeTab)) {
+  const other = activeTab === 'football' ? 'basketball' : 'football';
+  const t = document.querySelector('.tab[data-tab="' + other + '"]');
+  if (t && !sportOver(other)) { switchTab(other, t); if (typeof syncBottomBar === 'function') syncBottomBar(); }
+}
 markNextGame();
 updateProgress();
 updateCountdown();
@@ -3194,7 +3205,7 @@ function restoreState() {
   let st = null;
   try { st = JSON.parse(localStorage.getItem(STATE_KEY) || 'null'); } catch (e) {}
   if (!st) return;
-  if (st.tab && st.tab !== activeTab) {
+  if (st.tab && st.tab !== activeTab && !sportOver(st.tab)) {
     const t = document.querySelector('.tab[data-tab="' + st.tab + '"]');
     if (t) switchTab(st.tab, t);
   }
